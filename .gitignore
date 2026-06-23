@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local tooling & unrelated/stray files (not part of the app)
+.claude/
+mentality-landing/
+Untitled
